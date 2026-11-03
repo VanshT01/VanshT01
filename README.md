@@ -11,7 +11,7 @@ Computer Science student at UMass Amherst (AI concentration, graduating May 2027
 | [Apex Strategist](https://github.com/VanshT01/Apex-Strategist) ([live](https://apex-strategist-web.vercel.app/)) | Formula 1 race strategy simulator with a seeded Monte Carlo engine, covering 125K+ laps | Python, FastAPI, Next.js, PostgreSQL |
 | [Aerobott Surveillance System](https://github.com/VanshT01/Aerobott-Surveillance-System) | Real-time drone and CCTV backend with telemetry, geofencing, recording, and vision events | Python, FastAPI, PostgreSQL, MQTT |
 | [Aerobott Attendance System](https://github.com/VanshT01/Aerobott-Attendance-System) | CCTV attendance pipeline with multi-frame face identity confirmation | Python, YOLO, ByteTrack, InsightFace |
-| [Minuteman Tickets](https://github.com/VanshT01/minuteman-tickets-vercel) ([live](https://minuteman-tickets-vercel.vercel.app)) | Verified ticket marketplace for UMass students | TypeScript, Next.js, Supabase |
+| [Minuteman Tickets](https://github.com/VanshT01/minuteman-tickets-vercel) | Verified ticket marketplace for UMass students | TypeScript, Next.js, Supabase |
 | [CamVid Segmentation](https://github.com/VanshT01/URV-2025) | CNN semantic segmentation research, 67.3% mIoU across 11 classes | Python, PyTorch |
 
 ## Technical Skills
