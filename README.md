@@ -1,49 +1,23 @@
-# 👋 Hi, I’m Vansh Talreja
+# Vansh Talreja
 
-I’m a **Junior studying Computer Science at the University of Massachusetts Amherst**, with a strong interest in building real-world, production-ready software.
+Computer Science student at UMass Amherst (AI concentration, graduating May 2027) focused on backend systems, data modeling, and applied machine learning. Previously a software engineering intern at Aerobott and a junior engineer at Upgrade AI.
 
----
+[LinkedIn](https://www.linkedin.com/in/vansh-talreja-271529213/) | [Email](mailto:vanshtalreja798@gmail.com)
 
-## 👨‍💻 About Me
+## Featured Projects
 
-- 💻 Interested in **software engineering, full-stack development, and systems**
-- 🚀 Experienced with **Next.js, TypeScript, Python, C++, cloud platforms, and APIs**
-- 🧠 Enjoy working on **data-driven applications, scalable backend systems, and ML-powered tools**
-- 🍳 Love cooking, 🎮 gaming, and ⚽ soccer outside of class
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Apex Strategist](https://github.com/VanshT01/Apex-Strategist) ([live](https://apex-strategist-web.vercel.app/)) | Formula 1 race strategy simulator with a seeded Monte Carlo engine, covering 125K+ laps | Python, FastAPI, Next.js, PostgreSQL |
+| [Aerobott Surveillance System](https://github.com/VanshT01/Aerobott-Surveillance-System) | Real-time drone and CCTV backend with telemetry, geofencing, recording, and vision events | Python, FastAPI, PostgreSQL, MQTT |
+| [Aerobott Attendance System](https://github.com/VanshT01/Aerobott-Attendance-System) | CCTV attendance pipeline with multi-frame face identity confirmation | Python, YOLO, ByteTrack, InsightFace |
+| [Minuteman Tickets](https://github.com/VanshT01/minuteman-tickets-vercel) ([live](https://minuteman-tickets-vercel.vercel.app)) | Verified ticket marketplace for UMass students | TypeScript, Next.js, Supabase |
+| [CamVid Segmentation](https://github.com/VanshT01/URV-2025) | CNN semantic segmentation research, 67.3% mIoU across 11 classes | Python, PyTorch |
 
----
+## Technical Skills
 
-## 🔧 What I Work On
-
-- Full-stack web applications (Next.js, React, REST APIs)
-- Backend & systems-oriented projects
-- Data, ML, and applied AI projects
-- Developer tooling, automation, and open-source contributions
-
----
-
-## 🤝 Collaboration
-
-I’m open to collaborating on:
-- Web & full-stack applications  
-- Software engineering projects  
-- Data science / ML projects  
-
-If it’s challenging and real-world, I’m interested.
-
----
-
-## 📫 Contact
-
-- 📧 Email: **vanshtalreja798@gmail.com**
-- 💼 LinkedIn: **https://www.linkedin.com/in/vansh-talreja-271529213/**
-
----
-
-⭐ Always building. Always learning.
-
-
-<!---
-VanshT01/VanshT01 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **Languages:** Java, Python, C++, SQL, TypeScript, JavaScript
+- **Backend & Data:** PostgreSQL, data modeling, Spark, FastAPI, REST APIs
+- **Frontend:** React, Next.js
+- **AI & ML:** PyTorch, scikit-learn, RAG, LLM agents, OpenAI APIs
+- **Cloud & Tools:** AWS, Docker, Kubernetes, Git
