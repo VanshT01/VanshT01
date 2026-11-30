@@ -8,6 +8,7 @@ Computer Science student at UMass Amherst (AI concentration, graduating May 2027
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [DealTrace](https://github.com/VanshT01/DealTrace) ([live](https://deal-trace-pearl.vercel.app/)) | Evidence-first sales account assistant that answers as cited claims, flagging conflicting or missing evidence | Python, FastAPI, Next.js, Gemini |
 | [Apex Strategist](https://github.com/VanshT01/Apex-Strategist) ([live](https://apex-strategist-web.vercel.app/)) | Formula 1 race strategy simulator with a seeded Monte Carlo engine, covering 125K+ laps | Python, FastAPI, Next.js, PostgreSQL |
 | [Aerobott Surveillance System](https://github.com/VanshT01/Aerobott-Surveillance-System) | Real-time drone and CCTV backend with telemetry, geofencing, recording, and vision events | Python, FastAPI, PostgreSQL, MQTT |
 | [Aerobott Attendance System](https://github.com/VanshT01/Aerobott-Attendance-System) | CCTV attendance pipeline with multi-frame face identity confirmation | Python, YOLO, ByteTrack, InsightFace |
