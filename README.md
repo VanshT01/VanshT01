@@ -8,6 +8,7 @@ Computer Science student at UMass Amherst (AI concentration, graduating May 2027
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [CommerceIQ](https://github.com/VanshT01/CommerceIQ) ([live](https://commerceiq-vansh.streamlit.app/)) | End-to-end e-commerce analytics platform on the Olist Brazilian marketplace dataset (~100K orders), with a dbt star-schema warehouse and ML models | Python, PostgreSQL, dbt, Airflow, Streamlit |
 | [DealTrace](https://github.com/VanshT01/DealTrace) ([live](https://deal-trace-pearl.vercel.app/)) | Evidence-first sales account assistant that answers as cited claims, flagging conflicting or missing evidence | Python, FastAPI, Next.js, Gemini |
 | [Apex Strategist](https://github.com/VanshT01/Apex-Strategist) ([live](https://apex-strategist-web.vercel.app/)) | Formula 1 race strategy simulator with a seeded Monte Carlo engine, covering 125K+ laps | Python, FastAPI, Next.js, PostgreSQL |
 | [Aerobott Surveillance System](https://github.com/VanshT01/Aerobott-Surveillance-System) | Real-time drone and CCTV backend with telemetry, geofencing, recording, and vision events | Python, FastAPI, PostgreSQL, MQTT |
