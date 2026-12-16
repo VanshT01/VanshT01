@@ -19,7 +19,8 @@ Computer Science student at UMass Amherst (AI concentration, graduating May 2027
 ## Technical Skills
 
 - **Languages:** Java, Python, C++, SQL, TypeScript, JavaScript
-- **Backend & Data:** PostgreSQL, data modeling, Spark, FastAPI, REST APIs
+- **Backend & Data:** PostgreSQL, data modeling, Spark, FastAPI, REST APIs, dbt, Airflow, data warehousing (star schema), ETL pipelines
 - **Frontend:** React, Next.js
-- **AI & ML:** PyTorch, scikit-learn, RAG, LLM agents, OpenAI APIs
-- **Cloud & Tools:** AWS, Docker, Kubernetes, Git
+- **AI & ML:** PyTorch, scikit-learn, RAG, LLM agents, OpenAI APIs, statistical hypothesis testing, time-series forecasting
+- **Cloud & Tools:** AWS, Docker, Kubernetes, Git, GitHub Actions, pytest
+- **Analytics & BI:** Streamlit, Tableau, Excel
