@@ -14,7 +14,7 @@ Computer Science student at UMass Amherst (AI concentration, graduating May 2027
 | [Aerobott Surveillance System](https://github.com/VanshT01/Aerobott-Surveillance-System) | Real-time drone and CCTV backend with telemetry, geofencing, recording, and vision events | Python, FastAPI, PostgreSQL, MQTT |
 | [Aerobott Attendance System](https://github.com/VanshT01/Aerobott-Attendance-System) | CCTV attendance pipeline with multi-frame face identity confirmation | Python, YOLO, ByteTrack, InsightFace |
 | [Minuteman Tickets](https://github.com/VanshT01/minuteman-tickets-vercel) | Verified ticket marketplace for UMass students | TypeScript, Next.js, Supabase |
-| [CamVid Segmentation](https://github.com/VanshT01/URV-2025) | CNN semantic segmentation research, 67.3% mIoU across 11 classes | Python, PyTorch |
+| [StrataDB](https://github.com/VanshT01/stratadb) ([live](https://stratadb.onrender.com)) | Crash-safe LSM-tree key-value storage engine with a Redis-compatible server, written from scratch with zero dependencies; ~100K ops/sec (226K pipelined) | Java 21, Java NIO, RESP |
 
 ## Technical Skills
 
